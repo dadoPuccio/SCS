@@ -5,7 +5,7 @@ Implementation of SCS proposed in
 
 ## Installation
 
-In order to execute the code, you will need a working [Anaconda](https://www.anaconda.com/) installation. We recommend creating a new conda environment using the following commands:
+In order to execute the code, you will need a working [Anaconda](https://www.anaconda.com/) installation. We recommend creating a new conda environment using the following command:
 ```
 conda env create -f conda_env.yml
 conda activate scs_env
